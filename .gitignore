@@ -1,0 +1,25 @@
+# Credenciales y datos locales
+/TOKEN DEL BOT DE TELEGRAM.txt
+*[Tt][Oo][Kk][Ee][Nn]*.txt
+.env
+.env.*
+*.sqlite*
+*.db
+SteamFreePractica/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Editores y archivos generados
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+*.log
+*.zip
